@@ -14,6 +14,8 @@ import re
 import subprocess
 import time
 
+import utils.transport
+import utils.session
 MODEL_SHA256 = {
     "smollm2": "fab954d296aa25885960ed771a005343c220ac93ef78a53454e667e334935fe9",
     "granite": "555b91485955bc96eb445b57dd4bbf8809aa7d8cce7c313f4f8bc5b2340896b4",
