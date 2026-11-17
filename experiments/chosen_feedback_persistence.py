@@ -11,6 +11,8 @@ from pathlib import Path
 import re
 import tempfile
 
+import utils.transport
+import utils.session
 SCHEMA = "pleasure.chosen-only-external-policy.v1"
 EVIDENCE_CLASS = "EXTERNAL_CHOSEN_ONLY_SYNTHETIC_POLICY"
 ACTIVITIES = frozenset(("archive", "garden"))
