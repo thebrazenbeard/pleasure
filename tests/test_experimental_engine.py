@@ -8,6 +8,8 @@ from pathlib import Path
 from pleasure_experiment import ExperimentalPleasureRuntime, Observation, PilotConfig
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 
 
