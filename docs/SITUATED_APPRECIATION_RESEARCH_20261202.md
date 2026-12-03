@@ -18,3 +18,11 @@ Research anchors (human findings/theory, not evidence of AI experience):
 - Bryant (2021), savoring: https://doi.org/10.3389/fpsyg.2021.771698
 
 Preserve the existing T0 boundary in EXPERIMENTAL_ENGINE.md. Proposed evaluation not executed; no implementation, host binding, new persistence, or qualification.
+
+## Follow-up: common valence and qualitative diversity (2026-12-02)
+
+Do not infer that diverse kinds of appreciation require a multidimensional hedonic signal. Berridge & Kringelbach (2015), https://pmc.ncbi.nlm.nih.gov/articles/PMC4425246/ , review evidence of overlapping neural reward systems across sensory and higher pleasures. Chatterjee & Vartanian (2014), https://pubmed.ncbi.nlm.nih.gov/24768244/ , describe aesthetic experience as interaction among sensory-motor, emotion-valuation and meaning-knowledge systems. Cowen et al. (2020), https://doi.org/10.1073/pnas.1910704117 , identify multiple dimensions of human reported music experience across two cultures. These human findings motivate, but do not establish, an artificial analogue.
+
+Distinguish appraisal magnitude from the represented character of its object, and both from subjective quality. A scalar positive-valence signal with retained contextual representation could preserve functional distinctions as well as a vector. Only a scalar-only bottleneck necessarily loses distinctions between equally scored cases. A richer state vector is not proof of richer experience.
+
+Compare existing scalar-plus-context against a scalar-only ablation, matched context-only control and optional vector appraisal with matched information/compute. Use equal-valence authored cases with different independently specified interpretation or continuation requirements; measure unseen transfer, context correction, appraisal/choice separation, cost, and off-target carryover. Scalar-plus-context winning or matching defeats the proposed need for more hedonic channels on this task. No empirical or implementation claim; preserve existing T0 boundaries.
